@@ -8,6 +8,7 @@ namespace UpdateAllMyRepos
     static async Task Main()
     {
       string token = "github_pat_xxxxxxxxxxxxxxxxx";
+      
 
       using (var github = new GitHubClient(token))
       {
@@ -20,6 +21,9 @@ namespace UpdateAllMyRepos
               $"{(repository.RepoPrivate ? "Privé" : "Public")}");
         }
       }
+
+      Console.WriteLine("Appuyez sur une touche pour quitter...");
+      Console.ReadKey();
     }
   }
 }
