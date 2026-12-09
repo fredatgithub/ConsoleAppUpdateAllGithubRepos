@@ -8,7 +8,6 @@ namespace UpdateAllMyRepos
     static async Task Main()
     {
       string token = "github_pat_xxxxxxxxxxxxxxxxx";
-      
 
       using (var github = new GitHubClient(token))
       {
