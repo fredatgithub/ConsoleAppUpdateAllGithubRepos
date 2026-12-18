@@ -15,9 +15,7 @@ namespace UpdateAllMyRepos
 
         foreach (var repository in repositories)
         {
-          Console.WriteLine(
-              $"{repository.FullName} - " +
-              $"{(repository.RepoPrivate ? "Privé" : "Public")}");
+          Console.WriteLine($"{repository.FullName} - " + $"{(repository.RepoPrivate ? "Privé" : "Public")}");
         }
       }
 

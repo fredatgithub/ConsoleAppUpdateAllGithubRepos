@@ -3,7 +3,7 @@
   <Profiles />
   <Settings>
     <Setting Name="BackupGitDirectory" Type="System.String" Scope="User">
-      <Value Profile="(Default)">D:\GitHubBackup</Value>
+      <Value Profile="(Default)">E:\GitHubBackup</Value>
     </Setting>
     <Setting Name="GithubToken" Type="System.String" Scope="User">
       <Value Profile="(Default)">to be input</Value>

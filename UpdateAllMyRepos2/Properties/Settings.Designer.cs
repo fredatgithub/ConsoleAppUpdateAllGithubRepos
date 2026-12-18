@@ -25,7 +25,7 @@ namespace UpdateAllMyRepos2.Properties {
         
         [global::System.Configuration.UserScopedSettingAttribute()]
         [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
-        [global::System.Configuration.DefaultSettingValueAttribute("D:\\GitHubBackup")]
+        [global::System.Configuration.DefaultSettingValueAttribute("E:\\GitHubBackup")]
         public string BackupGitDirectory {
             get {
                 return ((string)(this["BackupGitDirectory"]));
