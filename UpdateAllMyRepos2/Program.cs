@@ -11,7 +11,7 @@ namespace UpdateAllMyRepos2
     {
 
       string token = "github_pat_enter_your_token_here";
-      //token = ReadTokenFile("token.txt");
+      token = ReadTokenFile("token.txt");
       if (token == "github_pat_enter_your_token_here")
       {
         Console.WriteLine("Veuillez insérer votre token Github dans le fichier token.txt");
